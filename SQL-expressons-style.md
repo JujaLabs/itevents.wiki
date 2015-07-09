@@ -19,6 +19,13 @@
 
 Пример создания таблицы.
 
+    CREATE TABLE person (
+      id INT8 NOT NULL,
+      first_name VARCHAR(30) NOT NULL,
+      middle_name VARCHAR(30),
+      last_name VARCHAR(30) NOT NULL,
+      PRIMARY KEY (id)
+    );
 
 <b>Примечания</b>
 
