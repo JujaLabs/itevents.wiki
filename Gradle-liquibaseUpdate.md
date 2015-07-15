@@ -11,4 +11,4 @@ LiquibaseUpdate **за замовчанням** бере параметри із
 
 Наприклад:
 
-`gradle liquibaseUpdate -Pusername=postgres -Ppassword=f4w62ujg1 -Purl=jdbc:postgresql://localhost:5430/test`
+`gradle liquibaseUpdate -Pusername=postgres -Ppassword=f4w62ujg1 -Purl=jdbc:postgresql://localhost:5432/test`
