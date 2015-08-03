@@ -1,0 +1,7 @@
+<h3>ПОКИ НЕ УХВАЛЕНО.</h3>
+<h4>Правила використання.</h4> 
+Створений файл **local.properties.TEMPLATE**<br>
+На локальній машині треба створити **local.properties** по шаблону **local.properties.TEMPLATE**.<br>
+**local.properties** додано в **.gitignore**
+
+Для всіх нових **property** які зв'язані із певними конфігураціями, потрібно створювати шаблон, та додавати у  **local.properties.TEMPLATE** файл.
