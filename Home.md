@@ -1,3 +1,3 @@
-# Welcome to the ITEvents wiki!
+# Новини у вікі
 
-Articles that helps to develop and to use ITEvents project.
+**25.08.15** - додано [[Резюме зустрічі 18.08.15]] 
