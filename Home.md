@@ -1,6 +1,6 @@
-**:fire:[Останні зміни](https://github.com/JuniorsJava/itevents/wiki/_history)**
+**:fire: [Останні зміни](https://github.com/JuniorsJava/itevents/wiki/_history)**
 
-### :newspaper:Нове у вікі
+### :newspaper: Нове у вікі
 
 * **26.08.15** - додано [[Резюме зустрічі 26.08.15]] 
 * **25.08.15** - додано [[Резюме зустрічі 18.08.15]] 
