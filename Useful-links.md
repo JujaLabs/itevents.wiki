@@ -12,7 +12,7 @@
 ### Swagger
 * [Необходимая и достаточная документация для внедрения Swagger в проект на SpringMVC](http://springfox.github.io/springfox/docs/current/)
 
-###Log4j2
+### Log4j2
 * Почитать про разные способы логирования можно на <a href="http://habrahabr.ru/post/247647">Хабрахабр</a>
 
 * Ну очень детальное описание про Log4j2 <a href="http://www.skipy.ru/useful/logging.html#log4j_usage">здесь</a>
