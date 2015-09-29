@@ -1,6 +1,6 @@
 **:fire: [Останні зміни](https://github.com/JuniorsJava/itevents/wiki/_history)**
 
-**:mailbox: [Atom](https://github.com/JuniorsJava/itevents/wiki.atom)**
+**:mailbox: [Підписатись на оновлення (Atom)](https://github.com/JuniorsJava/itevents/wiki.atom)**
 
 ### :newspaper: Нове у вікі
 
