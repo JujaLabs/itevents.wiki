@@ -1,5 +1,5 @@
 **:fire: [Останні зміни](https://github.com/JuniorsJava/itevents/wiki/_history)**
-
+**:mailbox: [Atom](https://github.com/JuniorsJava/itevents/wiki.atom)**
 ### :newspaper: Нове у вікі
 * **29.09.15** - додано [[Резюме зустрічі 29.09.15]] 
 * **29.09.15** - в [[Корисні матеріали]] додано посилання **Принципы объекто-ориентированного проектирования**
