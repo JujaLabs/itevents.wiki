@@ -4,6 +4,7 @@
 
 ### :newspaper: Нове у вікі
 
+* **29.10.15** - в [[Корисні матеріали]] додано посилання *[Spring MVC Test Tutorial](http://www.petrikainulainen.net/spring-mvc-test-tutorial/)*
 * **28.10.15** - в [[Корисні матеріали]] додано посилання *[Шпаргалка программиста Java 3. Коллекции в Java (стандартные, guava, apache, trove, gc-collections и другие)](http://habrahabr.ru/company/luxoft/blog/256877/)*
 * **22.10.15** -  в [[Корисні матеріали]] додано посилання *[Документация по PostgreSQL 9.1.1](http://postgresql.ru.net/manual/index.html)*
 * **20.10.15** - додано [[Резюме зустрічі 20.10.15]] 
