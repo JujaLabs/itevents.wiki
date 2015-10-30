@@ -39,4 +39,4 @@
 7. Запустить сканирование командой `gradle sonarqube`
 8. Смотреть отчет: [http://localhost/sonar/dashboard/index/1](http://localhost/sonar/dashboard/index/1)
 
-![](https://photos-4.dropbox.com/t/2/AAA4XehReWMn2tbODyjrRvghou69qOxZRIpxfR-2jhW18A/12/198121272/png/32x32/1/1446210000/0/2/screencapture-localhost-sonar-dashboard-index-1-1446203399167.png/CLiuvF4gASACIAMgBSAHKAIoBw/pzoDSfwAr6VCgX2SQsX47xQP1DpqlF6mRTfr-gTG3xo?size=1600x1200&size_mode=2)
+![https://photos-4.dropbox.com/t/2/AAA4XehReWMn2tbODyjrRvghou69qOxZRIpxfR-2jhW18A/12/198121272/png/32x32/1/1446210000/0/2/screencapture-localhost-sonar-dashboard-index-1-1446203399167.png/CLiuvF4gASACIAMgBSAHKAIoBw/pzoDSfwAr6VCgX2SQsX47xQP1DpqlF6mRTfr-gTG3xo?size=1600x1200&size_mode=2](https://photos-4.dropbox.com/t/2/AAA4XehReWMn2tbODyjrRvghou69qOxZRIpxfR-2jhW18A/12/198121272/png/32x32/1/1446210000/0/2/screencapture-localhost-sonar-dashboard-index-1-1446203399167.png/CLiuvF4gASACIAMgBSAHKAIoBw/pzoDSfwAr6VCgX2SQsX47xQP1DpqlF6mRTfr-gTG3xo?size=1600x1200&size_mode=2)
