@@ -4,6 +4,7 @@
 
 ### :newspaper: Нове у вікі
 
+* **30.10.15** - в [[Корисні матеріали]] додано посилання *[[Установка SonarQube на localhost]]*
 * **30.10.15** - додано [[Резюме зустрічі 28.10.15]]
 * **29.10.15** - в [[Корисні матеріали]] додано посилання *[Spring MVC Test Tutorial](http://www.petrikainulainen.net/spring-mvc-test-tutorial/)*
 * **28.10.15** - в [[Корисні матеріали]] додано посилання *[Шпаргалка программиста Java 3. Коллекции в Java (стандартные, guava, apache, trove, gc-collections и другие)](http://habrahabr.ru/company/luxoft/blog/256877/)*
