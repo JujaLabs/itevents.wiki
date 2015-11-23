@@ -16,7 +16,7 @@
     * On Windows: `bin/windows-x86-XX/StartSonar.bat`
 5. Настроить Gradle Sonar Plugin:
 
-    В [gradle.properies](https://docs.gradle.org/current/userguide/build_environment.html) добавить настройки:
+    В [gradle.properties](https://docs.gradle.org/current/userguide/build_environment.html) добавить настройки:
     
     ```
     systemProp.sonar.host.url=http://localhost:80/sonar
