@@ -1,4 +1,5 @@
 * [[Головна|Home]]
+* [[Workflow]]
 * [Останні зміни](https://github.com/JuniorsJava/itevents/wiki/_history)
 * [[Требования к коду|Требования к коду]]
 * [[Резюме зустрічей|Резюме зустрічей]]
